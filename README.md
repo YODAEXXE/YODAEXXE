@@ -1,7 +1,38 @@
-# 👋 Hello, I'm Samuel
+# 👋 Hello, I'm Samuel Morais
 
-🎯 Cybersecurity Student | Aspiring Pentester  
-💻 Focused on building real skills through hands-on projects  
+💻 Beginner in Cybersecurity & Pentest  
+🐍 Python | 🐚 Bash Script  
+
+---
+
+## 📊 GitHub Stats
+
+![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=SamuelMorais&show_icons=true&theme=radical)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelMorais&layout=compact&theme=radical&langs_count=3)
+
+---
+
+## 🛠️ Technologies
+
+![Python](https://img.shields.io/badge/-Python-000?&logo=python)
+![Bash](https://img.shields.io/badge/-Bash-000?&logo=gnu-bash)
+
+---
+
+## 📫 Contact
+
+[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?&logo=instagram&logoColor=white)](https://instagram.com/fck._mott)
+[![Gmail](https://img.shields.io/badge/-Gmail-D14836?&logo=gmail&logoColor=white)](mailto:primosamuelmorais@gmail.com)
+
+---
+
+## 🚀 About Me
+
+- 🔐 Studying cybersecurity and pentest  
+- 🧠 Learning by building projects  
+- ⚡ Focused on evolving every day  
+
 
 ---
 
