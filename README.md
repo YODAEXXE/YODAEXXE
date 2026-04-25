@@ -9,8 +9,7 @@
 
 ![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=SamuelMorais&show_icons=true&theme=radical)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelMorais&layout=compact&theme=radical&langs_count=3)
-
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YODAEXXE&layout=compact&theme=radical&langs_count=3&hide=html,css)
 ---
 
 ## 🛠️ Technologies
