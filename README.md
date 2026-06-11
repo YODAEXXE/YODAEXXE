@@ -1,75 +1,127 @@
 # 👋 Hello, I'm Samuel Morais
 
-💻 Beginner in Cybersecurity & Pentest  
-🐍 Python | 🐚 Bash Script  
+💻 Cybersecurity Student | 🐍 Python Developer | 🐧 Linux User
+
+I'm a cybersecurity student focused on Offensive Security, Networking and Security Automation. I enjoy building tools, studying network protocols, automating tasks and developing practical skills through labs and personal projects.
 
 ---
 
-## 📊 GitHub Stats
+## 🔐 Areas of Interest
 
-![Samuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=SamuelMorais&show_icons=true&theme=radical)
+- Penetration Testing
+- Offensive Security
+- Network Security
+- Security Automation
+- Blue Team Fundamentals
+- Linux
+- Python Development
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YODAEXXE&layout=compact&theme=radical&langs_count=3&hide=html,css)
 ---
 
-## 🛠️ Technologies
+## 🛠️ Technical Skills
 
-![Python](https://img.shields.io/badge/-Python-000?&logo=python)
-![Bash](https://img.shields.io/badge/-Bash-000?&logo=gnu-bash)
+### 🌐 Networking
+- TCP/IP
+- DNS
+- HTTP / HTTPS
+- Port and Service Enumeration
+- Basic Network Analysis
+
+### 🐍 Programming
+- Python
+- Bash Scripting
+
+### 🔒 Cybersecurity
+- Port Scanning
+- Banner Grabbing
+- Enumeration Techniques
+- Hashing Algorithms
+- Basic Web Security Testing
+- Security Automation
+
+### 💻 Operating Systems
+- Linux
+- Windows
+
+---
+
+## 🚀 Featured Projects
+
+### 🔎 Port Scanner
+Multithreaded Python tool capable of identifying open ports and collecting service banners for reconnaissance activities.
+
+### 🌐 HTTP Authentication Tester
+Educational project developed for private lab environments to understand authentication mechanisms and brute-force concepts.
+
+### 🐙 OCTOPUSHASH
+CLI hash generator supporting:
+- MD5
+- SHA-1
+- SHA-256
+- SHA-384
+- SHA-512
+
+### 📄 HTML Parser & Web Scraper
+Python tool capable of:
+- Extracting page titles
+- Collecting hyperlinks
+- Parsing HTML content
+- Detecting phone numbers through regular expressions
+
+---
+
+## 🧪 Labs & Practical Learning
+
+- TryHackMe
+- Hack The Box
+- Personal Linux Lab
+- Python Security Projects
+- Networking Experiments
+
+---
+
+## 📚 Currently Learning
+
+- Blue Team Fundamentals
+- SOC Operations
+- Log Analysis
+- Threat Hunting
+- Security Monitoring
+- Advanced Networking
+
+---
+
+## 🎯 Goals for 2026
+
+- Build more cybersecurity projects
+- Improve Python development skills
+- Deepen networking knowledge
+- Study defensive security techniques
+- Earn cybersecurity certifications
+- Contribute to open-source projects
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YODAEXXE&show_icons=true&theme=tokyonight"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YODAEXXE&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+## 📜 Certifications
+
+> Currently pursuing cybersecurity certifications and practical training through industry-recognized programs.
 
 ---
 
 ## 📫 Contact
 
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?&logo=instagram&logoColor=white)](https://instagram.com/fck._mott)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?&logo=gmail&logoColor=white)](mailto:primosamuelmorais@gmail.com)
+- GitHub: https://github.com/YODAEXXE
+- Instagram: @fck._mott
 
 ---
 
-## 🚀 About Me
-
-- 🔐 Studying cybersecurity and pentest  
-- 🧠 Learning by building projects  
-- ⚡ Focused on evolving every day  
-
-
----
-
-## 🚀 About Me
-- 📚 Studying Cybersecurity with focus on **Red Team / Pentesting**
-- 🧠 Strong interest in **networks, automation and security**
-- ⚡ Learning by doing — building tools and solving real problems
-
----
-
-## 🛠️ Skills
-
-### 🌐 Computer Networks
-- TCP/IP fundamentals  
-- Ports, protocols and services  
-- Basic network analysis  
-
-### 🐍 Python
-- Automation scripts  
-- Web scraping & data extraction  
-- Networking tools (sockets, scanners)  
-
-### 🔐 Pentesting (Beginner)
-- Port scanning  
-- Banner grabbing  
-- Basic enumeration techniques  
-
----
-
-## 📈 Currently Improving
-- Writing cleaner and more structured code  
-- Building security tools from scratch  
-- Deepening knowledge in networking and offensive security  
-
----
-
-## 📫 Contact
-- GitHub: YODAEXXE
----
-
-⭐ *Always learning, always building.*
+⭐ Always learning. Always building.
